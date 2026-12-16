@@ -1,0 +1,5 @@
+*
+!requirements.txt
+!ocr/
+!checks/
+**/__pycache__

@@ -1,0 +1,125 @@
+openapi: 3.1.0
+info:
+  title: C-05 OCR Service
+  version: 1.0.0
+servers:
+  - url: https://ocr:8443
+paths:
+  /ready:
+    get:
+      operationId: readiness
+      summary: Модель загружена и сервис принимает вызовы
+      responses:
+        '200':
+          description: Модель загружена
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [ready]
+                properties:
+                  ready: {type: boolean, const: true}
+        '503':
+          description: Модель ещё не загружена
+  /internal/v1/ocr/recognize:
+    post:
+      operationId: O01
+      summary: Распознать изображение или отрендеренную страницу PDF
+      security:
+        - FileBearer: []
+      parameters:
+        - in: header
+          name: X-Trace-Id
+          required: true
+          schema: {type: string, pattern: '\S'}
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required: [image, file_id, job_id]
+              properties:
+                image:
+                  type: string
+                  format: binary
+                  description: PNG или JPEG до 25 млн пикселей
+                file_id: {type: string, pattern: '\S'}
+                job_id: {type: string, pattern: '\S'}
+                page: {type: integer, minimum: 1}
+      responses:
+        '200':
+          description: Полный текст и позиции строк. Для пустой страницы text равен пустой строке.
+          headers:
+            Server-Timing:
+              description: Длительность распознавания в миллисекундах
+              schema: {type: string, example: 'ocr;dur=250.135'}
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [text]
+                properties:
+                  text: {type: string}
+                  segments:
+                    type: array
+                    items:
+                      type: object
+                      required: [text]
+                      properties:
+                        text: {type: string}
+                        locator:
+                          type: object
+                          properties:
+                            page: {type: integer, minimum: 1}
+                            polygon:
+                              type: array
+                              description: Вершины строки в пикселях [x, y] от верхнего левого угла
+                              items:
+                                type: array
+                                minItems: 2
+                                maxItems: 2
+                                items: {type: integer}
+        '400':
+          $ref: '#/components/responses/Error'
+          description: Некорректный запрос
+        '401':
+          $ref: '#/components/responses/Error'
+          description: Отсутствующий или недействительный токен
+        '403':
+          $ref: '#/components/responses/Error'
+          description: Чужой сервис или недостаточно прав
+        '413':
+          $ref: '#/components/responses/Error'
+          description: Более 25 млн пикселей или multipart свыше 128 МиБ
+        '422':
+          $ref: '#/components/responses/Error'
+          description: Повреждённое или неподдерживаемое изображение
+        '429':
+          $ref: '#/components/responses/Error'
+          description: Слот обработки занят
+        '503':
+          $ref: '#/components/responses/Error'
+          description: Модель недоступна или произошла ошибка движка
+        '504':
+          $ref: '#/components/responses/Error'
+          description: Истёк срок вызова
+components:
+  securitySchemes:
+    FileBearer:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+      description: RS256, проверяются iss, aud, exp, sub и scope. Значения задаются в окружении.
+  responses:
+    Error:
+      description: Ошибка вызова O01
+      content:
+        application/json:
+          schema:
+            type: object
+            required: [code, message, trace_id]
+            properties:
+              code: {type: string}
+              message: {type: string}
+              trace_id: {type: string}
