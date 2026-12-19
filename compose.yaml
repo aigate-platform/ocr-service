@@ -1,0 +1,27 @@
+services:
+  ocr:
+    build: .
+    cpus: 2
+    mem_limit: 6g
+    restart: unless-stopped
+    ports:
+      - "8443:8443"
+      - "127.0.0.1:9101:9101"
+    environment:
+      OCR_THREADS: "2"
+      OCR_WORKERS: "1"
+      OCR_TIMEOUT: ${OCR_TIMEOUT:-60}
+      OCR_MODEL_DIR: /models
+      OCR_TLS_CERT: /run/ocr/tls.pem
+      OCR_TLS_KEY: /run/ocr/tls.key
+      OCR_PUBLIC_KEY: /run/ocr/public.pem
+      OCR_ISSUER: ${OCR_ISSUER:-gateway}
+      OCR_AUDIENCE: ${OCR_AUDIENCE:-ocr-service}
+      OCR_SUBJECT: ${OCR_SUBJECT:-file-service}
+      OCR_SCOPE: ${OCR_SCOPE:-ocr:recognize}
+    volumes:
+      - ${OCR_MODEL_DIR:-./models}:/models:ro
+      - ${OCR_KEYS_DIR:-./.local/keys}:/run/ocr:ro
+    read_only: true
+    tmpfs:
+      - /tmp:uid=10001,gid=10001,mode=0700,size=256m
