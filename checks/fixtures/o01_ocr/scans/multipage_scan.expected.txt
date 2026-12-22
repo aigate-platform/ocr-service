@@ -1,0 +1,18 @@
+--- PAGE 1 ---
+РЕГЛАМЕНТ № 14-К от 15.12.2026
+
+Проект: Альфа (идентификатор ALPHA-01).
+Срок согласования отчёта — 3 рабочих дня.
+Размер суточных по России: 1 500,00 руб.
+Максимальный размер файла в системе: 20 МБ.
+Ответственный: Фёдоров Пётр Семёнович.
+Контрольные буквы: ёлка, подъезд, щётка, йод.
+
+--- PAGE 2 ---
+TECHNICAL SPECIFICATION v2.1 (2026-12-15)
+
+Service: O01 OCR API on host VM-05.
+Engine: PP-OCRv5 Mobile + eslav Cyrillic dictionary.
+Profile: 2 CPU threads, max concurrency = 1 job.
+Endpoint: POST /internal/v1/ocr/recognize.
+Return empty text on blank pages without error.

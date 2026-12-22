@@ -1,0 +1,46 @@
+[
+  {
+    "case": "ru_clean_png_with_page",
+    "description": "Корректный multipart-запрос на распознавание чистого русского PNG-скана с номером страницы",
+    "headers": {
+      "Authorization": "Bearer file-service-token-example",
+      "X-Trace-Id": "trace-o01-0001"
+    },
+    "file_path": "scans/ru_clean.png",
+    "media_type": "image/png",
+    "fields": {
+      "file_id": "33333333-3333-4333-8333-333333333305",
+      "job_id": "55555555-5555-4555-8555-555555555501",
+      "page": 1
+    }
+  },
+  {
+    "case": "en_clean_png_without_page",
+    "description": "Корректный запрос без необязательного поля page",
+    "headers": {
+      "Authorization": "Bearer file-service-token-example",
+      "X-Trace-Id": "trace-o01-0002"
+    },
+    "file_path": "scans/en_clean.png",
+    "media_type": "image/png",
+    "fields": {
+      "file_id": "33333333-3333-4333-8333-333333333306",
+      "job_id": "55555555-5555-4555-8555-555555555502"
+    }
+  },
+  {
+    "case": "empty_white_png",
+    "description": "Пустая белая страница — корректный вход, должен вернуть 200 OK с text == ''",
+    "headers": {
+      "Authorization": "Bearer file-service-token-example",
+      "X-Trace-Id": "trace-o01-0003"
+    },
+    "file_path": "scans/empty_white.png",
+    "media_type": "image/png",
+    "fields": {
+      "file_id": "33333333-3333-4333-8333-333333333307",
+      "job_id": "55555555-5555-4555-8555-555555555503",
+      "page": 1
+    }
+  }
+]

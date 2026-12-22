@@ -19,7 +19,7 @@
     "AVX512_CNL",
     "AVX512_ICL"
   ],
-  "startup_s": 4.236,
+  "startup_s": 5.46,
   "quality": {
     "ru": {
       "reference": "Отчёт за апрель\nОплата получена 12 апреля.\nСумма заказа 1250 рублей.",
@@ -28,78 +28,30 @@
         {
           "text": "Отчёт за апрель",
           "locator": {
-            "polygon": [
-              [
-                59,
-                84
-              ],
-              [
-                462,
-                96
-              ],
-              [
-                460,
-                154
-              ],
-              [
-                57,
-                142
-              ]
-            ]
+            "start_char": 0,
+            "end_char": 15
           }
         },
         {
           "text": "Оплата получена 12 апреля.",
           "locator": {
-            "polygon": [
-              [
-                57,
-                173
-              ],
-              [
-                755,
-                178
-              ],
-              [
-                755,
-                235
-              ],
-              [
-                56,
-                229
-              ]
-            ]
+            "start_char": 16,
+            "end_char": 42
           }
         },
         {
           "text": "Сумма заказа 1250 рублей.",
           "locator": {
-            "polygon": [
-              [
-                57,
-                258
-              ],
-              [
-                723,
-                256
-              ],
-              [
-                723,
-                315
-              ],
-              [
-                57,
-                317
-              ]
-            ]
+            "start_char": 43,
+            "end_char": 68
           }
         }
       ],
       "errors": 0,
       "chars": 68,
       "cer": 0.0,
-      "ocr_ms": 339.437,
-      "peak_rss_mib": 685.7
+      "ocr_ms": 718.655,
+      "peak_rss_mib": 692.8
     },
     "en": {
       "reference": "Monthly report\nPayment received on April 12.\nOrder total 1250 dollars.",
@@ -108,78 +60,30 @@
         {
           "text": "Monthly report",
           "locator": {
-            "polygon": [
-              [
-                57,
-                88
-              ],
-              [
-                406,
-                90
-              ],
-              [
-                405,
-                151
-              ],
-              [
-                56,
-                148
-              ]
-            ]
+            "start_char": 0,
+            "end_char": 14
           }
         },
         {
           "text": "Payment received on April 12.",
           "locator": {
-            "polygon": [
-              [
-                55,
-                173
-              ],
-              [
-                754,
-                173
-              ],
-              [
-                754,
-                232
-              ],
-              [
-                55,
-                232
-              ]
-            ]
+            "start_char": 15,
+            "end_char": 44
           }
         },
         {
           "text": "Order total 1250 dollars.",
           "locator": {
-            "polygon": [
-              [
-                57,
-                258
-              ],
-              [
-                626,
-                261
-              ],
-              [
-                626,
-                314
-              ],
-              [
-                57,
-                310
-              ]
-            ]
+            "start_char": 45,
+            "end_char": 70
           }
         }
       ],
       "errors": 0,
       "chars": 70,
       "cer": 0.0,
-      "ocr_ms": 219.359,
-      "peak_rss_mib": 712.7
+      "ocr_ms": 422.887,
+      "peak_rss_mib": 732.8
     },
     "ru_small": {
       "reference": "Счёт № 381-Б\nПодъезд 6, этаж 3.\nТелефон +7 (000) 555-01-02",
@@ -188,78 +92,30 @@
         {
           "text": "Счёт № 381-5",
           "locator": {
-            "polygon": [
-              [
-                9,
-                14
-              ],
-              [
-                68,
-                14
-              ],
-              [
-                68,
-                24
-              ],
-              [
-                9,
-                24
-              ]
-            ]
+            "start_char": 0,
+            "end_char": 12
           }
         },
         {
           "text": "Подъезд 6, этаж 3.",
           "locator": {
-            "polygon": [
-              [
-                8,
-                29
-              ],
-              [
-                91,
-                29
-              ],
-              [
-                91,
-                40
-              ],
-              [
-                8,
-                40
-              ]
-            ]
+            "start_char": 13,
+            "end_char": 31
           }
         },
         {
           "text": "Телефон +7 (000) 555-01-02",
           "locator": {
-            "polygon": [
-              [
-                8,
-                43
-              ],
-              [
-                130,
-                43
-              ],
-              [
-                130,
-                55
-              ],
-              [
-                8,
-                55
-              ]
-            ]
+            "start_char": 32,
+            "end_char": 58
           }
         }
       ],
       "errors": 1,
       "chars": 58,
       "cer": 0.01724,
-      "ocr_ms": 111.281,
-      "peak_rss_mib": 714.5
+      "ocr_ms": 182.635,
+      "peak_rss_mib": 734.6
     },
     "en_small": {
       "reference": "Invoice #381-B\nUnit 6, floor 3.\nReference I1l0O-555-01-02",
@@ -268,78 +124,30 @@
         {
           "text": "Invoice #381-B",
           "locator": {
-            "polygon": [
-              [
-                8,
-                14
-              ],
-              [
-                72,
-                14
-              ],
-              [
-                72,
-                24
-              ],
-              [
-                8,
-                24
-              ]
-            ]
+            "start_char": 0,
+            "end_char": 14
           }
         },
         {
           "text": "Unit 6, floor 3.",
           "locator": {
-            "polygon": [
-              [
-                9,
-                30
-              ],
-              [
-                68,
-                30
-              ],
-              [
-                68,
-                39
-              ],
-              [
-                9,
-                39
-              ]
-            ]
+            "start_char": 15,
+            "end_char": 31
           }
         },
         {
           "text": "Reference 11100-555-01-02",
           "locator": {
-            "polygon": [
-              [
-                8,
-                43
-              ],
-              [
-                120,
-                43
-              ],
-              [
-                120,
-                55
-              ],
-              [
-                8,
-                55
-              ]
-            ]
+            "start_char": 32,
+            "end_char": 57
           }
         }
       ],
       "errors": 3,
       "chars": 57,
       "cer": 0.05263,
-      "ocr_ms": 88.431,
-      "peak_rss_mib": 715.5
+      "ocr_ms": 190.8,
+      "peak_rss_mib": 735.7
     }
   },
   "mixed": {
@@ -347,18 +155,18 @@
     "calls": [
       {
         "page": 2,
-        "call_ms": 223.84,
-        "ocr_ms": 215.187
+        "call_ms": 363.23,
+        "ocr_ms": 354.206
       },
       {
         "page": 3,
-        "call_ms": 198.15,
-        "ocr_ms": 189.891
+        "call_ms": 357.14,
+        "ocr_ms": 347.86
       }
     ],
     "wait_s": 0.0,
-    "work_s": 0.46,
-    "total_s": 0.46
+    "work_s": 0.8088,
+    "total_s": 0.8088
   },
   "forbidden": 403,
   "load": {
@@ -366,589 +174,589 @@
       "calls": [
         {
           "page": 1,
-          "call_ms": 222.92,
-          "ocr_ms": 215.366
+          "call_ms": 416.32,
+          "ocr_ms": 405.26
         }
       ],
-      "wait_s": 0.0005,
-      "work_s": 0.2385,
-      "total_s": 0.239,
+      "wait_s": 0.0009,
+      "work_s": 0.444,
+      "total_s": 0.4449,
       "matches_reference": true,
-      "peak_rss_mib": 777.3,
-      "avg_ocr_ms": 215.37,
-      "avg_call_ms": 222.92
+      "peak_rss_mib": 790.1,
+      "avg_ocr_ms": 405.26,
+      "avg_call_ms": 416.32
     },
     "10": {
       "calls": [
         {
           "page": 1,
-          "call_ms": 192.51,
-          "ocr_ms": 181.797
+          "call_ms": 746.13,
+          "ocr_ms": 733.838
         },
         {
           "page": 2,
-          "call_ms": 238.73,
-          "ocr_ms": 229.337
+          "call_ms": 358.77,
+          "ocr_ms": 348.611
         },
         {
           "page": 3,
-          "call_ms": 188.59,
-          "ocr_ms": 181.947
+          "call_ms": 388.18,
+          "ocr_ms": 373.735
         },
         {
           "page": 4,
-          "call_ms": 200.08,
-          "ocr_ms": 193.469
+          "call_ms": 380.2,
+          "ocr_ms": 368.06
         },
         {
           "page": 5,
-          "call_ms": 184.87,
-          "ocr_ms": 178.783
+          "call_ms": 396.6,
+          "ocr_ms": 387.707
         },
         {
           "page": 6,
-          "call_ms": 205.4,
-          "ocr_ms": 197.333
+          "call_ms": 429.18,
+          "ocr_ms": 401.662
         },
         {
           "page": 7,
-          "call_ms": 311.38,
-          "ocr_ms": 305.053
+          "call_ms": 385.6,
+          "ocr_ms": 376.386
         },
         {
           "page": 8,
-          "call_ms": 228.07,
-          "ocr_ms": 218.992
+          "call_ms": 421.88,
+          "ocr_ms": 412.499
         },
         {
           "page": 9,
-          "call_ms": 239.23,
-          "ocr_ms": 230.29
+          "call_ms": 360.57,
+          "ocr_ms": 346.538
         },
         {
           "page": 10,
-          "call_ms": 260.9,
-          "ocr_ms": 253.28
+          "call_ms": 373.76,
+          "ocr_ms": 363.453
         }
       ],
-      "wait_s": 0.2328,
-      "work_s": 2.3591,
-      "total_s": 2.5919,
+      "wait_s": 0.4379,
+      "work_s": 4.4306,
+      "total_s": 4.8685,
       "matches_reference": true,
-      "peak_rss_mib": 804.3,
-      "avg_ocr_ms": 217.03,
-      "avg_call_ms": 224.98
+      "peak_rss_mib": 802.9,
+      "avg_ocr_ms": 411.25,
+      "avg_call_ms": 424.09
     },
     "100": {
       "calls": [
         {
           "page": 1,
-          "call_ms": 242.04,
-          "ocr_ms": 231.816
+          "call_ms": 435.79,
+          "ocr_ms": 420.382
         },
         {
           "page": 2,
-          "call_ms": 233.04,
-          "ocr_ms": 225.357
+          "call_ms": 318.37,
+          "ocr_ms": 305.416
         },
         {
           "page": 3,
-          "call_ms": 223.37,
-          "ocr_ms": 192.371
+          "call_ms": 314.45,
+          "ocr_ms": 304.787
         },
         {
           "page": 4,
-          "call_ms": 244.87,
-          "ocr_ms": 232.193
+          "call_ms": 363.32,
+          "ocr_ms": 352.789
         },
         {
           "page": 5,
-          "call_ms": 242.1,
-          "ocr_ms": 235.328
+          "call_ms": 345.36,
+          "ocr_ms": 336.327
         },
         {
           "page": 6,
-          "call_ms": 231.1,
-          "ocr_ms": 222.38
+          "call_ms": 313.79,
+          "ocr_ms": 304.299
         },
         {
           "page": 7,
-          "call_ms": 264.36,
-          "ocr_ms": 256.136
+          "call_ms": 334.49,
+          "ocr_ms": 324.17
         },
         {
           "page": 8,
-          "call_ms": 268.07,
-          "ocr_ms": 260.476
+          "call_ms": 303.06,
+          "ocr_ms": 293.054
         },
         {
           "page": 9,
-          "call_ms": 287.5,
-          "ocr_ms": 278.735
+          "call_ms": 314.29,
+          "ocr_ms": 304.898
         },
         {
           "page": 10,
-          "call_ms": 219.93,
-          "ocr_ms": 213.07
+          "call_ms": 338.15,
+          "ocr_ms": 328.111
         },
         {
           "page": 11,
-          "call_ms": 244.63,
-          "ocr_ms": 236.201
+          "call_ms": 345.11,
+          "ocr_ms": 334.857
         },
         {
           "page": 12,
-          "call_ms": 218.79,
-          "ocr_ms": 209.546
+          "call_ms": 359.79,
+          "ocr_ms": 350.172
         },
         {
           "page": 13,
-          "call_ms": 233.28,
-          "ocr_ms": 226.324
+          "call_ms": 332.47,
+          "ocr_ms": 322.922
         },
         {
           "page": 14,
-          "call_ms": 199.48,
-          "ocr_ms": 193.049
+          "call_ms": 339.14,
+          "ocr_ms": 325.941
         },
         {
           "page": 15,
-          "call_ms": 204.01,
-          "ocr_ms": 198.206
+          "call_ms": 321.38,
+          "ocr_ms": 312.025
         },
         {
           "page": 16,
-          "call_ms": 211.41,
-          "ocr_ms": 204.733
+          "call_ms": 374.33,
+          "ocr_ms": 362.957
         },
         {
           "page": 17,
-          "call_ms": 222.91,
-          "ocr_ms": 216.252
+          "call_ms": 482.57,
+          "ocr_ms": 468.699
         },
         {
           "page": 18,
-          "call_ms": 196.61,
-          "ocr_ms": 188.45
+          "call_ms": 307.12,
+          "ocr_ms": 296.932
         },
         {
           "page": 19,
-          "call_ms": 203.0,
-          "ocr_ms": 195.792
+          "call_ms": 333.59,
+          "ocr_ms": 324.533
         },
         {
           "page": 20,
-          "call_ms": 218.61,
-          "ocr_ms": 212.435
+          "call_ms": 343.05,
+          "ocr_ms": 332.167
         },
         {
           "page": 21,
-          "call_ms": 202.35,
-          "ocr_ms": 195.491
+          "call_ms": 321.24,
+          "ocr_ms": 311.218
         },
         {
           "page": 22,
-          "call_ms": 195.37,
-          "ocr_ms": 188.682
+          "call_ms": 342.43,
+          "ocr_ms": 329.774
         },
         {
           "page": 23,
-          "call_ms": 202.23,
-          "ocr_ms": 195.456
+          "call_ms": 344.66,
+          "ocr_ms": 335.155
         },
         {
           "page": 24,
-          "call_ms": 190.67,
-          "ocr_ms": 182.47
+          "call_ms": 333.84,
+          "ocr_ms": 323.924
         },
         {
           "page": 25,
-          "call_ms": 222.4,
-          "ocr_ms": 212.787
+          "call_ms": 338.48,
+          "ocr_ms": 328.888
         },
         {
           "page": 26,
-          "call_ms": 240.28,
-          "ocr_ms": 231.257
+          "call_ms": 325.74,
+          "ocr_ms": 315.167
         },
         {
           "page": 27,
-          "call_ms": 219.86,
-          "ocr_ms": 213.336
+          "call_ms": 316.23,
+          "ocr_ms": 302.891
         },
         {
           "page": 28,
-          "call_ms": 239.06,
-          "ocr_ms": 232.035
+          "call_ms": 335.9,
+          "ocr_ms": 325.814
         },
         {
           "page": 29,
-          "call_ms": 235.04,
-          "ocr_ms": 223.486
+          "call_ms": 328.5,
+          "ocr_ms": 318.749
         },
         {
           "page": 30,
-          "call_ms": 234.72,
-          "ocr_ms": 226.643
+          "call_ms": 318.44,
+          "ocr_ms": 308.58
         },
         {
           "page": 31,
-          "call_ms": 212.91,
-          "ocr_ms": 191.742
+          "call_ms": 333.13,
+          "ocr_ms": 323.244
         },
         {
           "page": 32,
-          "call_ms": 179.46,
-          "ocr_ms": 171.814
+          "call_ms": 321.45,
+          "ocr_ms": 310.329
         },
         {
           "page": 33,
-          "call_ms": 201.55,
-          "ocr_ms": 195.27
+          "call_ms": 313.29,
+          "ocr_ms": 304.338
         },
         {
           "page": 34,
-          "call_ms": 205.09,
-          "ocr_ms": 197.903
+          "call_ms": 354.57,
+          "ocr_ms": 344.751
         },
         {
           "page": 35,
-          "call_ms": 219.66,
-          "ocr_ms": 212.048
+          "call_ms": 316.69,
+          "ocr_ms": 307.124
         },
         {
           "page": 36,
-          "call_ms": 198.92,
-          "ocr_ms": 191.172
+          "call_ms": 336.58,
+          "ocr_ms": 326.793
         },
         {
           "page": 37,
-          "call_ms": 187.47,
-          "ocr_ms": 181.218
+          "call_ms": 312.8,
+          "ocr_ms": 301.642
         },
         {
           "page": 38,
-          "call_ms": 209.26,
-          "ocr_ms": 201.606
+          "call_ms": 315.28,
+          "ocr_ms": 305.269
         },
         {
           "page": 39,
-          "call_ms": 196.5,
-          "ocr_ms": 189.09
+          "call_ms": 297.73,
+          "ocr_ms": 288.141
         },
         {
           "page": 40,
-          "call_ms": 189.07,
-          "ocr_ms": 182.787
+          "call_ms": 339.1,
+          "ocr_ms": 328.998
         },
         {
           "page": 41,
-          "call_ms": 178.28,
-          "ocr_ms": 171.234
+          "call_ms": 315.76,
+          "ocr_ms": 306.106
         },
         {
           "page": 42,
-          "call_ms": 188.65,
-          "ocr_ms": 182.128
+          "call_ms": 311.56,
+          "ocr_ms": 302.218
         },
         {
           "page": 43,
-          "call_ms": 201.35,
-          "ocr_ms": 194.457
+          "call_ms": 316.53,
+          "ocr_ms": 307.206
         },
         {
           "page": 44,
-          "call_ms": 198.15,
-          "ocr_ms": 190.111
+          "call_ms": 312.35,
+          "ocr_ms": 302.124
         },
         {
           "page": 45,
-          "call_ms": 199.91,
-          "ocr_ms": 192.593
+          "call_ms": 394.37,
+          "ocr_ms": 378.995
         },
         {
           "page": 46,
-          "call_ms": 245.24,
-          "ocr_ms": 237.469
+          "call_ms": 446.22,
+          "ocr_ms": 433.086
         },
         {
           "page": 47,
-          "call_ms": 190.15,
-          "ocr_ms": 183.393
+          "call_ms": 386.72,
+          "ocr_ms": 375.866
         },
         {
           "page": 48,
-          "call_ms": 207.77,
-          "ocr_ms": 199.33
+          "call_ms": 362.3,
+          "ocr_ms": 346.034
         },
         {
           "page": 49,
-          "call_ms": 208.62,
-          "ocr_ms": 200.783
+          "call_ms": 418.65,
+          "ocr_ms": 404.425
         },
         {
           "page": 50,
-          "call_ms": 198.46,
-          "ocr_ms": 190.831
+          "call_ms": 344.86,
+          "ocr_ms": 332.048
         },
         {
           "page": 51,
-          "call_ms": 191.87,
-          "ocr_ms": 185.349
+          "call_ms": 553.83,
+          "ocr_ms": 543.761
         },
         {
           "page": 52,
-          "call_ms": 182.61,
-          "ocr_ms": 172.73
+          "call_ms": 348.84,
+          "ocr_ms": 337.246
         },
         {
           "page": 53,
-          "call_ms": 199.01,
-          "ocr_ms": 192.229
+          "call_ms": 368.53,
+          "ocr_ms": 357.368
         },
         {
           "page": 54,
-          "call_ms": 202.63,
-          "ocr_ms": 195.993
+          "call_ms": 353.07,
+          "ocr_ms": 341.761
         },
         {
           "page": 55,
-          "call_ms": 189.52,
-          "ocr_ms": 183.1
+          "call_ms": 363.75,
+          "ocr_ms": 353.054
         },
         {
           "page": 56,
-          "call_ms": 189.74,
-          "ocr_ms": 182.796
+          "call_ms": 374.16,
+          "ocr_ms": 362.367
         },
         {
           "page": 57,
-          "call_ms": 228.29,
-          "ocr_ms": 219.602
+          "call_ms": 371.92,
+          "ocr_ms": 361.127
         },
         {
           "page": 58,
-          "call_ms": 223.44,
-          "ocr_ms": 216.188
+          "call_ms": 345.41,
+          "ocr_ms": 334.331
         },
         {
           "page": 59,
-          "call_ms": 240.94,
-          "ocr_ms": 233.23
+          "call_ms": 334.85,
+          "ocr_ms": 324.5
         },
         {
           "page": 60,
-          "call_ms": 231.43,
-          "ocr_ms": 222.603
+          "call_ms": 349.14,
+          "ocr_ms": 337.732
         },
         {
           "page": 61,
-          "call_ms": 237.32,
-          "ocr_ms": 229.697
+          "call_ms": 355.22,
+          "ocr_ms": 342.729
         },
         {
           "page": 62,
-          "call_ms": 199.27,
-          "ocr_ms": 188.769
+          "call_ms": 350.55,
+          "ocr_ms": 338.482
         },
         {
           "page": 63,
-          "call_ms": 203.44,
-          "ocr_ms": 197.494
+          "call_ms": 374.16,
+          "ocr_ms": 357.945
         },
         {
           "page": 64,
-          "call_ms": 189.78,
-          "ocr_ms": 182.636
+          "call_ms": 330.01,
+          "ocr_ms": 314.532
         },
         {
           "page": 65,
-          "call_ms": 209.06,
-          "ocr_ms": 200.967
+          "call_ms": 342.97,
+          "ocr_ms": 332.225
         },
         {
           "page": 66,
-          "call_ms": 196.13,
-          "ocr_ms": 186.186
+          "call_ms": 344.53,
+          "ocr_ms": 329.705
         },
         {
           "page": 67,
-          "call_ms": 182.46,
-          "ocr_ms": 175.747
+          "call_ms": 345.03,
+          "ocr_ms": 332.998
         },
         {
           "page": 68,
-          "call_ms": 189.91,
-          "ocr_ms": 183.374
+          "call_ms": 363.58,
+          "ocr_ms": 352.077
         },
         {
           "page": 69,
-          "call_ms": 185.85,
-          "ocr_ms": 179.987
+          "call_ms": 373.96,
+          "ocr_ms": 361.857
         },
         {
           "page": 70,
-          "call_ms": 187.42,
-          "ocr_ms": 179.997
+          "call_ms": 347.76,
+          "ocr_ms": 337.821
         },
         {
           "page": 71,
-          "call_ms": 189.83,
-          "ocr_ms": 183.427
+          "call_ms": 630.82,
+          "ocr_ms": 618.796
         },
         {
           "page": 72,
-          "call_ms": 180.57,
-          "ocr_ms": 174.341
+          "call_ms": 349.83,
+          "ocr_ms": 335.799
         },
         {
           "page": 73,
-          "call_ms": 190.28,
-          "ocr_ms": 183.127
+          "call_ms": 340.19,
+          "ocr_ms": 327.921
         },
         {
           "page": 74,
-          "call_ms": 219.74,
-          "ocr_ms": 212.519
+          "call_ms": 402.98,
+          "ocr_ms": 388.848
         },
         {
           "page": 75,
-          "call_ms": 288.41,
-          "ocr_ms": 281.835
+          "call_ms": 340.71,
+          "ocr_ms": 329.638
         },
         {
           "page": 76,
-          "call_ms": 195.35,
-          "ocr_ms": 189.354
+          "call_ms": 353.28,
+          "ocr_ms": 341.811
         },
         {
           "page": 77,
-          "call_ms": 202.29,
-          "ocr_ms": 195.715
+          "call_ms": 382.66,
+          "ocr_ms": 372.705
         },
         {
           "page": 78,
-          "call_ms": 196.85,
-          "ocr_ms": 189.783
+          "call_ms": 339.96,
+          "ocr_ms": 329.066
         },
         {
           "page": 79,
-          "call_ms": 187.72,
-          "ocr_ms": 180.749
+          "call_ms": 372.13,
+          "ocr_ms": 362.606
         },
         {
           "page": 80,
-          "call_ms": 193.36,
-          "ocr_ms": 185.623
+          "call_ms": 330.68,
+          "ocr_ms": 315.129
         },
         {
           "page": 81,
-          "call_ms": 184.89,
-          "ocr_ms": 179.203
+          "call_ms": 321.45,
+          "ocr_ms": 311.746
         },
         {
           "page": 82,
-          "call_ms": 194.0,
-          "ocr_ms": 187.103
+          "call_ms": 333.52,
+          "ocr_ms": 322.802
         },
         {
           "page": 83,
-          "call_ms": 194.56,
-          "ocr_ms": 187.955
+          "call_ms": 344.1,
+          "ocr_ms": 334.678
         },
         {
           "page": 84,
-          "call_ms": 200.3,
-          "ocr_ms": 193.974
+          "call_ms": 381.31,
+          "ocr_ms": 366.272
         },
         {
           "page": 85,
-          "call_ms": 206.54,
-          "ocr_ms": 200.313
+          "call_ms": 387.45,
+          "ocr_ms": 377.958
         },
         {
           "page": 86,
-          "call_ms": 186.81,
-          "ocr_ms": 176.488
+          "call_ms": 384.77,
+          "ocr_ms": 370.888
         },
         {
           "page": 87,
-          "call_ms": 192.84,
-          "ocr_ms": 186.448
+          "call_ms": 402.32,
+          "ocr_ms": 392.745
         },
         {
           "page": 88,
-          "call_ms": 213.65,
-          "ocr_ms": 205.691
+          "call_ms": 384.47,
+          "ocr_ms": 374.892
         },
         {
           "page": 89,
-          "call_ms": 237.1,
-          "ocr_ms": 229.912
+          "call_ms": 351.1,
+          "ocr_ms": 339.502
         },
         {
           "page": 90,
-          "call_ms": 257.97,
-          "ocr_ms": 249.177
+          "call_ms": 372.27,
+          "ocr_ms": 356.987
         },
         {
           "page": 91,
-          "call_ms": 255.92,
-          "ocr_ms": 243.856
+          "call_ms": 393.64,
+          "ocr_ms": 378.057
         },
         {
           "page": 92,
-          "call_ms": 241.17,
-          "ocr_ms": 232.301
+          "call_ms": 387.94,
+          "ocr_ms": 377.122
         },
         {
           "page": 93,
-          "call_ms": 237.07,
-          "ocr_ms": 224.642
+          "call_ms": 387.25,
+          "ocr_ms": 375.419
         },
         {
           "page": 94,
-          "call_ms": 229.94,
-          "ocr_ms": 217.234
+          "call_ms": 376.42,
+          "ocr_ms": 365.731
         },
         {
           "page": 95,
-          "call_ms": 257.34,
-          "ocr_ms": 249.216
+          "call_ms": 334.02,
+          "ocr_ms": 322.831
         },
         {
           "page": 96,
-          "call_ms": 435.01,
-          "ocr_ms": 423.859
+          "call_ms": 542.75,
+          "ocr_ms": 530.719
         },
         {
           "page": 97,
-          "call_ms": 343.64,
-          "ocr_ms": 333.868
+          "call_ms": 345.28,
+          "ocr_ms": 324.166
         },
         {
           "page": 98,
-          "call_ms": 198.23,
-          "ocr_ms": 189.136
+          "call_ms": 357.09,
+          "ocr_ms": 347.974
         },
         {
           "page": 99,
-          "call_ms": 192.8,
-          "ocr_ms": 181.666
+          "call_ms": 423.4,
+          "ocr_ms": 413.394
         },
         {
           "page": 100,
-          "call_ms": 211.83,
-          "ocr_ms": 201.86
+          "call_ms": 322.46,
+          "ocr_ms": 311.776
         }
       ],
-      "wait_s": 2.5919,
-      "work_s": 22.6731,
-      "total_s": 25.265,
+      "wait_s": 4.8685,
+      "work_s": 37.6983,
+      "total_s": 42.5668,
       "matches_reference": true,
-      "peak_rss_mib": 811.5,
-      "avg_ocr_ms": 207.67,
-      "avg_call_ms": 215.84
+      "peak_rss_mib": 803.1,
+      "avg_ocr_ms": 346.06,
+      "avg_call_ms": 357.43
     }
   },
   "timeout": 504,

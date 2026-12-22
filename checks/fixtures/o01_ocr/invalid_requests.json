@@ -1,0 +1,40 @@
+[
+  {
+    "case": "missing_file_id",
+    "description": "Отсутствует обязательное поле file_id",
+    "expected_http_status": 400,
+    "fields": {
+      "job_id": "55555555-5555-4555-8555-555555555501",
+      "page": 1
+    }
+  },
+  {
+    "case": "empty_job_id",
+    "description": "Пустая строка в job_id (нарушает minLength: 1)",
+    "expected_http_status": 400,
+    "fields": {
+      "file_id": "33333333-3333-4333-8333-333333333305",
+      "job_id": ""
+    }
+  },
+  {
+    "case": "page_zero",
+    "description": "Некорректный номер страницы page=0 (нарушает minimum: 1)",
+    "expected_http_status": 400,
+    "fields": {
+      "file_id": "33333333-3333-4333-8333-333333333305",
+      "job_id": "55555555-5555-4555-8555-555555555501",
+      "page": 0
+    }
+  },
+  {
+    "case": "unexpected_url_field",
+    "description": "Запрещённое дополнительное поле image_url (additionalProperties: false; OCR не принимает URL)",
+    "expected_http_status": 400,
+    "fields": {
+      "file_id": "33333333-3333-4333-8333-333333333305",
+      "job_id": "55555555-5555-4555-8555-555555555501",
+      "image_url": "https://s3.internal/bucket/file.png"
+    }
+  }
+]

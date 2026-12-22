@@ -39,6 +39,7 @@ paths:
             schema:
               type: object
               required: [image, file_id, job_id]
+              additionalProperties: false
               properties:
                 image:
                   type: string
@@ -49,7 +50,7 @@ paths:
                 page: {type: integer, minimum: 1}
       responses:
         '200':
-          description: Полный текст и позиции строк. Для пустой страницы text равен пустой строке.
+          description: Полный текст и позиции строк. На пустой странице text и segments пусты.
           headers:
             Server-Timing:
               description: Длительность распознавания в миллисекундах
@@ -59,6 +60,7 @@ paths:
               schema:
                 type: object
                 required: [text]
+                additionalProperties: false
                 properties:
                   text: {type: string}
                   segments:
@@ -66,20 +68,24 @@ paths:
                     items:
                       type: object
                       required: [text]
+                      additionalProperties: false
                       properties:
                         text: {type: string}
                         locator:
                           type: object
+                          additionalProperties: false
                           properties:
                             page: {type: integer, minimum: 1}
-                            polygon:
-                              type: array
-                              description: Вершины строки в пикселях [x, y] от верхнего левого угла
-                              items:
-                                type: array
-                                minItems: 2
-                                maxItems: 2
-                                items: {type: integer}
+                            sheet: {type: string, minLength: 1}
+                            section: {type: string, minLength: 1}
+                            start_char:
+                              type: integer
+                              minimum: 0
+                              description: Индекс начала строки в text с нуля в кодовых точках Unicode
+                            end_char:
+                              type: integer
+                              minimum: 0
+                              description: Индекс сразу после последнего символа строки в text
         '400':
           $ref: '#/components/responses/Error'
           description: Некорректный запрос
@@ -119,7 +125,10 @@ components:
           schema:
             type: object
             required: [code, message, trace_id]
+            additionalProperties: false
             properties:
-              code: {type: string}
-              message: {type: string}
-              trace_id: {type: string}
+              code: {type: string, minLength: 1}
+              message: {type: string, minLength: 1}
+              trace_id: {type: string, minLength: 1}
+              request_id: {type: string, minLength: 1}
+              details: {type: object, additionalProperties: true}

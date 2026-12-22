@@ -1,0 +1,37 @@
+[
+  {
+    "case": "missing_text",
+    "description": "Отсутствует обязательное поле text",
+    "body": {
+      "segments": []
+    }
+  },
+  {
+    "case": "extra_confidence_field",
+    "description": "Лишнее поле confidence внутри сегмента (запрещено additionalProperties: false в ocr.yaml)",
+    "body": {
+      "text": "Пример",
+      "segments": [
+        {
+          "text": "Пример",
+          "confidence": 0.99
+        }
+      ]
+    }
+  },
+  {
+    "case": "invalid_locator_page_zero",
+    "description": "locator.page = 0 нарушает minimum: 1",
+    "body": {
+      "text": "Пример",
+      "segments": [
+        {
+          "text": "Пример",
+          "locator": {
+            "page": 0
+          }
+        }
+      ]
+    }
+  }
+]

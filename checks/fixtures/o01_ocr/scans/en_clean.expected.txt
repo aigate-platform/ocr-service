@@ -1,0 +1,7 @@
+TECHNICAL SPECIFICATION v2.1 (2026-12-15)
+
+Service: O01 OCR API on host VM-05.
+Engine: PP-OCRv5 Mobile + eslav Cyrillic dictionary.
+Profile: 2 CPU threads, max concurrency = 1 job.
+Endpoint: POST /internal/v1/ocr/recognize.
+Return empty text on blank pages without error.

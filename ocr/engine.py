@@ -47,12 +47,15 @@ def load_model():
 
 def format_result(result, page):
     segments = []
-    for line, polygon in zip(result["rec_texts"], result["rec_polys"], strict=True):
-        if line.strip():
-            locator = {"polygon": [[int(x), int(y)] for x, y in polygon]}
-            if page is not None:
-                locator["page"] = page
-            segments.append({"text": line, "locator": locator})
-    if not segments:
-        return {"text": ""}
-    return {"text": "\n".join(s["text"] for s in segments), "segments": segments}
+    separator = "\n"
+    start = 0
+    for line in result["rec_texts"]:
+        if not line.strip():
+            continue
+        end = start + len(line)
+        locator = {"start_char": start, "end_char": end}
+        if page is not None:
+            locator["page"] = page
+        segments.append({"text": line, "locator": locator})
+        start = end + len(separator)
+    return {"text": separator.join(s["text"] for s in segments), "segments": segments}

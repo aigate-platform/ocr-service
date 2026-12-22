@@ -14,6 +14,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends fonts-dejavu-co
 ENV OCR_RESULTS=/results
 COPY checks/requirements.txt checks/
 RUN --mount=type=cache,target=/root/.cache/pip pip install --timeout 120 -r checks/requirements.txt && pip check
+COPY ocr.yaml .
 COPY ocr ocr
 COPY checks checks
 CMD ["python", "-m", "pytest", "-q", "checks"]
