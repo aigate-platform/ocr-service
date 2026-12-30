@@ -95,7 +95,7 @@ def check_documents(worker, images, samples):
     assert metadata["text"] == "Cover page\n" + "\n".join(samples[k]["text"] for k in ("ru", "en"))
     assert [row["page"] for row in metadata["calls"]] == [2, 3]
     assert worker.extract("mixed", mixed, perf_counter()) is metadata
-    assert request(worker.client, scan("")).json() == {"text": ""}
+    assert request(worker.client, scan("")).json() == {"text": "", "segments": []}
     try:
         worker.extract("damaged", b"broken", perf_counter())
     except httpx.HTTPStatusError as exc:

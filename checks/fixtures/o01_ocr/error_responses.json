@@ -1,0 +1,97 @@
+[
+  {
+    "case": "400_invalid_request",
+    "http_status": 400,
+    "description": "Отсутствует обязательное поле multipart (file_id/job_id) или X-Trace-Id",
+    "body": {
+      "code": "INVALID_REQUEST",
+      "message": "Отсутствует обязательное поле file_id.",
+      "trace_id": "trace-o01-err-400",
+      "details": {
+        "field": "file_id"
+      }
+    }
+  },
+  {
+    "case": "401_unauthorized",
+    "http_status": 401,
+    "description": "Отсутствует или недействителен ServiceBearer токен",
+    "body": {
+      "code": "UNAUTHORIZED",
+      "message": "Требуется служебная аутентификация.",
+      "trace_id": "trace-o01-err-401"
+    }
+  },
+  {
+    "case": "403_forbidden_caller",
+    "http_status": 403,
+    "description": "Вызов O01 не от File Service (x-callers допускает только File)",
+    "body": {
+      "code": "FORBIDDEN",
+      "message": "Вызывающий сервис не имеет доступа к операции O01.",
+      "trace_id": "trace-o01-err-403"
+    }
+  },
+  {
+    "case": "413_payload_too_large",
+    "http_status": 413,
+    "description": "Изображение превышает лимит размера O01",
+    "body": {
+      "code": "PAYLOAD_TOO_LARGE",
+      "message": "Размер изображения превышает допустимый предел.",
+      "trace_id": "trace-o01-err-413",
+      "details": {
+        "max_bytes": 20971520
+      }
+    }
+  },
+  {
+    "case": "422_corrupted_or_unsupported_image",
+    "http_status": 422,
+    "description": "Битый файл (scans/corrupted.png) или неподдерживаемый формат (scans/unsupported.txt)",
+    "body": {
+      "code": "UNSUPPORTED_MEDIA_CONTENT",
+      "message": "Файл не является корректным изображением.",
+      "trace_id": "trace-o01-err-422",
+      "details": {
+        "file_id": "33333333-3333-4333-8333-333333333305"
+      }
+    }
+  },
+  {
+    "case": "429_capacity_exceeded",
+    "http_status": 429,
+    "description": "Воркер OCR занят (parallel=1 job) и отклоняет лишний запрос",
+    "body": {
+      "code": "OCR_CAPACITY_EXCEEDED",
+      "message": "Сервис OCR занят обработкой текущей задачи.",
+      "trace_id": "trace-o01-err-429",
+      "details": {
+        "max_concurrency": 1
+      }
+    }
+  },
+  {
+    "case": "503_service_not_ready",
+    "http_status": 503,
+    "description": "Модели PP-OCRv5 Mobile / eslav ещё не загружены",
+    "body": {
+      "code": "SERVICE_UNAVAILABLE",
+      "message": "Модели OCR не готовы к обработке запросов.",
+      "trace_id": "trace-o01-err-503"
+    }
+  },
+  {
+    "case": "504_ocr_timeout",
+    "http_status": 504,
+    "description": "Превышен deadline распознавания страницы",
+    "body": {
+      "code": "OCR_TIMEOUT",
+      "message": "Превышено время ожидания распознавания изображения.",
+      "trace_id": "trace-o01-err-504",
+      "details": {
+        "timeout_seconds": 30
+      }
+    }
+  }
+]

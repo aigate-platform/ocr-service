@@ -63,9 +63,9 @@ def create_app(access: Access, timeout: float = 60, loader=load_model) -> FastAP
     async def run(request):
         nonlocal uploading, work
         if model is None:
-            raise Failure(503, "unavailable", "Model not ready")
+            raise Failure(503, "Model not ready")
         if uploading or work is not None:
-            raise Failure(429, "busy", "OCR is busy")
+            raise Failure(429, "OCR is busy")
         uploading = True
         try:
             data, page = await read_input(request)
@@ -84,16 +84,16 @@ def create_app(access: Access, timeout: float = 60, loader=load_model) -> FastAP
         try:
             access.check(request.headers.get("authorization", ""))
             if not trace:
-                raise Failure(400, "invalid_request", "X-Trace-Id required")
+                raise Failure(400, "X-Trace-Id required")
             async with asyncio.timeout(timeout):
                 response = await run(request)
         except Failure as exc:
             response = error(exc, trace)
         except TimeoutError:
-            response = error(Failure(504, "timeout", "OCR deadline exceeded"), trace)
+            response = error(Failure(504, "OCR deadline exceeded"), trace)
         except Exception as exc:
             logging.error("OCR failed (%s)", type(exc).__name__)
-            response = error(Failure(503, "unavailable", "OCR unavailable"), trace)
+            response = error(Failure(503, "OCR unavailable"), trace)
         CALLS.labels(str(response.status_code)).inc()
         DURATION.observe(perf_counter() - start)
         return response

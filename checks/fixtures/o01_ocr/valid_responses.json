@@ -1,0 +1,42 @@
+[
+  {
+    "case": "ru_clean_with_segments",
+    "description": "Успешное распознавание русского скана с сегментами и локаторами",
+    "body": {
+      "text": "РЕГЛАМЕНТ № 14-К от 15.12.2026\nПроект: Альфа (идентификатор ALPHA-01).\nРазмер суточных по России: 1 500,00 руб.",
+      "segments": [
+        {
+          "text": "РЕГЛАМЕНТ № 14-К от 15.12.2026",
+          "locator": {
+            "page": 1,
+            "start_char": 0,
+            "end_char": 30
+          }
+        },
+        {
+          "text": "Проект: Альфа (идентификатор ALPHA-01).",
+          "locator": {
+            "page": 1,
+            "start_char": 31,
+            "end_char": 70
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "en_clean_text_only",
+    "description": "Минимальный валидный ответ (segments необязателен по ocr.yaml)",
+    "body": {
+      "text": "TECHNICAL SPECIFICATION v2.1 (2026-12-15)\nService: O01 OCR API on host VM-05."
+    }
+  },
+  {
+    "case": "empty_white_page",
+    "description": "Пустой распознанный текст на чистом листе — валидный 200 OK по контракту O01",
+    "body": {
+      "text": "",
+      "segments": []
+    }
+  }
+]

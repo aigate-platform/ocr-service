@@ -1,5 +1,6 @@
 *
 !requirements.txt
 !ocr/
+!ocr.yaml
 !checks/
 **/__pycache__

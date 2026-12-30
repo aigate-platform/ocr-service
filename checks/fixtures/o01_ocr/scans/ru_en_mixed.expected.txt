@@ -1,0 +1,6 @@
+ИНТЕГРАЦИЯ AI GATEWAY (ML + OCR)
+
+Сервис File Worker вызывает O01 синхронно по HTTP.
+Векторное хранилище: PostgreSQL + pgvector (vector(384)).
+Компрессия контекста: LLMLingua-2 (gentle / medium / strong).
+Таймаут обработки страницы: 30 секунд (HTTP 504).

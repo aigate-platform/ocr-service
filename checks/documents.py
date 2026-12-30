@@ -16,6 +16,7 @@ SAMPLES = {
 }
 Q2_TIMEOUT = 900
 OCR_TIMEOUT = 60
+OCR_URL = "/internal/v1/ocr/recognize"
 
 
 def scan(text, small=False, jpeg=False):
@@ -55,7 +56,7 @@ def request(client, image, page=None, file_id="sample", job_id="sample", timeout
     if page is not None:
         fields["page"] = str(page)
     return client.post(
-        "/internal/v1/ocr/recognize", data=fields, files={"image": ("scan", image)},
+        OCR_URL, data=fields, files={"image": ("scan", image)},
         headers={"X-Trace-Id": uuid4().hex}, timeout=httpx.Timeout(timeout, connect=min(3, timeout)),
     )
 
